@@ -1,0 +1,303 @@
+/* Custom CSS dengan tema Biru, Merah, Putih */
+
+:root {
+    --primary-blue: #0d6efd;
+    --secondary-blue: #0b5ed7;
+    --dark-blue: #0a58ca;
+    --accent-red: #dc3545;
+    --light-red: #f8d7da;
+    --pure-white: #ffffff;
+    --light-gray: #f8f9fa;
+    --dark-gray: #212529;
+}
+
+/* Body Styles */
+body {
+    background-color: var(--light-gray);
+    color: var(--dark-gray);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+}
+
+/* Cards */
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-blue);
+    border-color: var(--secondary-blue);
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+    color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.btn-danger {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+}
+
+.btn-danger:hover {
+    background-color: #bb2d3b;
+    border-color: #b02a37;
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.bg-tersedia {
+    background-color: #d4edda !important;
+    color: #155724;
+}
+
+.bg-disewa {
+    background-color: #f8d7da !important;
+    color: #721c24;
+}
+
+.bg-servis {
+    background-color: #fff3cd !important;
+    color: #856404;
+}
+
+/* Form Controls */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Alert Messages */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+.alert-success {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border-left: 4px solid #198754;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid var(--accent-red);
+}
+
+.alert-info {
+    background-color: #cff4fc;
+    color: #055160;
+    border-left: 4px solid #0dcaf0;
+}
+
+/* Table */
+.table th {
+    background-color: rgba(13, 110, 253, 0.1);
+    color: var(--dark-blue);
+    font-weight: 600;
+}
+
+/* Pagination */
+.pagination .page-item.active .page-link {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.pagination .page-link {
+    color: var(--primary-blue);
+}
+
+.pagination .page-link:hover {
+    color: var(--dark-blue);
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+}
+
+/* Login/Register Cards */
+.login-card, .register-card {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Motor Card */
+.motor-card {
+    height: 100%;
+}
+
+.motor-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.motor-card .card-text {
+    flex-grow: 1;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light-gray);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-blue);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary-blue);
+}
+
+/* Pagination Styles */
+.pagination {
+    margin: 20px 0;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    color: white;
+}
+
+.pagination .page-link {
+    color: var(--primary-blue);
+    border: 1px solid #dee2e6;
+    margin: 0 3px;
+    border-radius: 5px;
+}
+
+.pagination .page-link:hover {
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #6c757d;
+    pointer-events: none;
+    background-color: #fff;
+    border-color: #dee2e6;
+}
+
+/* Search Form */
+.search-box {
+    position: relative;
+}
+
+.search-box .search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d;
+}
+
+/* Status Badges */
+.bg-tersedia {
+    background-color: #d1e7dd !important;
+    color: #0f5132 !important;
+    border: 1px solid #badbcc;
+}
+
+.bg-disewa {
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+    border: 1px solid #f5c2c7;
+}
+
+.bg-servis {
+    background-color: #fff3cd !important;
+    color: #856404 !important;
+    border: 1px solid #ffecb5;
+}
+
+/* Card Hover Effect */
+.motor-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.motor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    .pagination .page-link {
+        padding: 0.375rem 0.5rem;
+        font-size: 0.875rem;
+    }
+    
+    .pagination .page-item:first-child .page-link,
+    .pagination .page-item:last-child .page-link {
+        display: none;
+    }
+}
